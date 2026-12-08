@@ -1,0 +1,15 @@
+{
+  "architectures": [
+    "ViTForImageClassification"
+  ],
+  "id2label": {
+    "0": "safe",
+    "1": "nsfw"
+  },
+  "label2id": {
+    "safe": 0,
+    "nsfw": 1
+  },
+  "model_type": "vit",
+  "num_labels": 2
+}

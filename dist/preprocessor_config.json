@@ -1,0 +1,11 @@
+{
+  "do_normalize": false,
+  "do_rescale": true,
+  "rescale_factor": 0.00392156862745098,
+  "do_resize": true,
+  "size": {
+    "height": 384,
+    "width": 384
+  },
+  "image_processor_type": "ViTImageProcessor"
+}
